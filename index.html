@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#071a36" />
+  <meta property="og:title" content="MBKD MULTITECH | Solutions techniques & approvisionnement" />
+  <meta property="og:description" content="Centrale d’achat et entreprise multisectorielle au Congo : sourcing, énergie solaire, équipements industriels, sécurité électronique, informatique et BTP." />
+  <meta property="og:type" content="website" />
+  <title>MBKD Multitech | Engineering & Technical Solutions – Congo</title>
+  <meta name="description" content="MBKD MULTITECH – Votre partenaire technologique & énergétique au Congo. Énergie solaire, vidéosurveillance, clôtures électriques, contrôle d'accès, BTP, équipements industriels et sourcing Chine-Congo." />
+  <link rel="icon" type="image/png" href="assets/logo-mbkd.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-tagline" data-i18n="topbar_slogan">MBKD MULTITECH – Votre partenaire technologique & énergétique au Congo</div>
+      <div class="topbar-actions">
+        <a href="tel:+242068078619" class="topbar-link" title="Ligne Commerciale">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +242 06 807 86 19
+        </a>
+        <span class="sep">|</span>
+        <a href="tel:+242057060536" class="topbar-link" title="Ligne Technique & Sécurité">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +242 05 706 05 36
+        </a>
+        <span class="sep hide-sm">|</span>
+        <a href="mailto:mbkdmultitech@gmail.com" class="topbar-link hide-sm">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          mbkdmultitech@gmail.com
+        </a>
+        <div class="social-pills">
+          <a href="https://facebook.com" target="_blank" rel="noopener" class="soc-btn fb" aria-label="Facebook" title="MBKD MULTITECH Facebook">f</a>
+          <button type="button" onclick="openWaModal()" class="soc-btn wa" aria-label="WhatsApp" title="Écrire sur WhatsApp">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2z"/></svg>
+          </button>
+          <a href="https://tiktok.com" target="_blank" rel="noopener" class="soc-btn tt" aria-label="TikTok" title="MBKD MULTITECH TikTok">♪</a>
+        </div>
+        <button type="button" id="langToggle" class="lang-btn" onclick="toggleLanguage()">🇫🇷 FR ▾</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#accueil" class="brand" onclick="navigate('accueil')">
+        <img src="assets/logo-mbkd.png" alt="MBKD Multitech Logo" class="brand-logo" />
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#accueil" class="nav-item active" data-page="accueil" onclick="navigate('accueil')" data-i18n="nav_home">ACCUEIL</a>
+        <a href="#apropos" class="nav-item" data-page="apropos" onclick="navigate('apropos')" data-i18n="nav_about">À PROPOS</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-item dropdown-trigger" onclick="navigate('services')" data-i18n="nav_services">NOS SERVICES ▾</button>
+          <div class="dropdown-menu">
+            <a href="#services" onclick="filterService('solaire')">☀️ Énergie Solaire</a>
+            <a href="#services" onclick="filterService('videosurveillance')">📹 Vidéosurveillance HD/IP</a>
+            <a href="#services" onclick="filterService('clotures')">⚡ Clôtures Électriques</a>
+            <a href="#services" onclick="filterService('acces')">🔐 Contrôle d'Accès</a>
+            <a href="#services" onclick="filterService('reseaux')">🌐 Informatique & Réseaux</a>
+            <a href="#services" onclick="filterService('industrie')">⚙️ Équipements Industriels</a>
+            <a href="#services" onclick="filterService('btp')">🏗️ BTP & Génie Civil</a>
+            <a href="#services" onclick="filterService('sourcing')">🚢 Sourcing & Import Chine-Congo</a>
+            <a href="#services" onclick="filterService('gps')">📍 Géolocalisation GPS</a>
+            <a href="#services" onclick="filterService('maintenance')">🛠️ Maintenance Technique</a>
+          </div>
+        </div>
+        <a href="#catalogue" class="nav-item" data-page="catalogue" onclick="navigate('catalogue')" data-i18n="nav_catalog">CATALOGUE</a>
+        <a href="#simulateur" class="nav-item" data-page="simulateur" onclick="navigate('simulateur')" data-i18n="nav_sim">SIMULATEUR</a>
+        <a href="#suivi" class="nav-item" data-page="suivi" onclick="navigate('suivi')" data-i18n="nav_track">SUIVI & SAV</a>
+        <a href="#devis" class="nav-item" data-page="devis" onclick="navigate('devis')" data-i18n="nav_quote">DEMANDE DE DEVIS</a>
+        <a href="#sourcing" class="nav-item" data-page="sourcing" onclick="navigate('sourcing')">DEMANDE DE SOURCING</a>
+        <a href="#admin" class="nav-item" data-page="admin" onclick="navigate('admin')">ADMINISTRATION</a>
+        <a href="#flyers" class="nav-item" data-page="flyers" onclick="navigate('flyers')">FLYERS & PLAQ.</a>
+        <a href="#projet" class="nav-item" data-page="projet" onclick="navigate('projet')">PROJET & RECETTE</a>
+        <a href="#contact" class="nav-item" data-page="contact" onclick="navigate('contact')" data-i18n="nav_contact">CONTACT</a>
+      </nav>
+
+      <div class="nav-right">
+        <button type="button" class="cart-trigger" onclick="toggleCart()" aria-label="Panier Devis">
+          🛒 <span class="cart-badge" id="cartCount">0</span>
+        </button>
+        <button type="button" class="burger" onclick="toggleMobileMenu()" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- VIEW: ACCUEIL -->
+  <main id="view-accueil" class="page-view active">
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <div class="hero-kicker">ENGINEERING & TECHNICAL SOLUTIONS</div>
+          <h1 class="hero-title">
+            <span class="navy" data-i18n="hero_t1">DES SOLUTIONS INTELLIGENTES</span><br />
+            <span class="red" data-i18n="hero_t2">POUR UN AVENIR DURABLE</span>
+          </h1>
+          <p class="hero-desc" data-i18n="hero_desc">
+            MBKD MULTITECH vous accompagne dans la fourniture, l'installation et la maintenance de solutions technologiques, énergétiques et industrielles adaptées à vos besoins au Congo.
+          </p>
+          <div class="hero-checks">
+            <div class="check-item"><span class="check-icon">✓</span> Qualité Premium</div>
+            <div class="check-item"><span class="check-icon">✓</span> Technologie avancée</div>
+            <div class="check-item"><span class="check-icon">✓</span> Service professionnel</div>
+            <div class="check-item"><span class="check-icon">✓</span> Accompagnement personnalisé</div>
+          </div>
+          <div class="hero-cta-row">
+            <button type="button" class="btn btn-primary" onclick="navigate('services')">DÉCOUVRIR NOS SERVICES <span>›</span></button>
+            <button type="button" class="btn btn-outline" onclick="navigate('simulateur')">⚡ SIMULATEUR SOLAIRE</button>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="hero-montage-wrap">
+            <img src="assets/hero-montage.jpg" alt="MBKD Multitech Solutions Solaire Vidéosurveillance Sourcing" class="hero-montage-img" />
+            <div class="hero-overlay-card">
+              <div class="sourcing-header">
+                <span class="globe-badge">🌐</span>
+                <div>
+                  <div class="sourcing-title">SOURCING & APPROVISIONNEMENT</div>
+                  <div class="sourcing-route"><span class="r-red">CHINE</span> – <span class="r-white">CONGO</span> – <span class="r-gold">INTERNATIONAL</span></div>
+                </div>
+              </div>
+              <ul class="sourcing-list">
+                <li>✓ Recherche de fournisseurs selon votre cahier des charges</li>
+                <li>✓ Recherche selon vos critères techniques et budgétaires</li>
+                <li>✓ Contrôle qualité rigoureux avant expédition</li>
+                <li>✓ Organisation du fret et de la livraison selon le dossier</li>
+              </ul>
+              <button type="button" class="btn btn-blue-sm" onclick="navigate('suivi')">SUIVRE UN COLIS / EN SAVOIR PLUS ›</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLIENT SECTORS STRIP -->
+    <section class="sectors-bar">
+      <div class="container">
+        <div class="sectors-grid">
+          <div class="sector-pill">🏠 PARTICULIERS</div>
+          <div class="sector-pill">🏢 ENTREPRISES</div>
+          <div class="sector-pill">🏭 INDUSTRIES</div>
+          <div class="sector-pill">🤝 ONG</div>
+          <div class="sector-pill">🏛️ INSTITUTIONS</div>
+          <div class="sector-pill">⛏️ MINES</div>
+          <div class="sector-pill">🛢️ PÉTROLE & GAZ</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SIGNATURE INSTITUTIONNELLE PREMIUM -->
+    <section class="institutional-band" aria-label="Présentation de MBKD MULTITECH">
+      <div class="container institutional-inner">
+        <div class="institutional-copy">
+          <span class="institutional-eyebrow">MBKD MULTITECH · RÉPUBLIQUE DU CONGO</span>
+          <h2>Une centrale d’achat. Un partenaire multisectoriel.</h2>
+          <p>Nous accompagnons les particuliers, entreprises, ONG et institutions dans leurs besoins en équipements, approvisionnement et solutions techniques.</p>
+        </div>
+        <div class="institutional-promise">
+          <span class="promise-mark">✦</span>
+          <div><strong>Des solutions fiables,</strong><br><span>un partenaire de confiance.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOS DOMAINES D'EXPERTISE -->
+    <section class="section expertise-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="line"></span>
+          <h2>NOS DOMAINES D'EXPERTISE</h2>
+          <span class="line"></span>
+        </div>
+
+        <div class="expertise-grid" id="expertiseGrid">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- PROMO MOTO TRICYCLE TVS & WHATSAPP / DEVIS BANNER -->
+    <section class="promo-strip-section">
+      <div class="container promo-dual-grid">
+        <!-- Promo TVS -->
+        <div class="promo-tvs-card">
+          <div class="tvs-left">
+            <span class="promo-badge">PROMOTION EXCLUSIVE</span>
+            <h3>MOTO TRICYCLE TVS</h3>
+            <p class="tvs-specs">6 PLACES &nbsp;|&nbsp; PUISSANCE <strong>200CC</strong></p>
+            <p class="tvs-sub">Idéal transport urbain, logistique & activité commerciale au Congo.</p>
+          </div>
+          <div class="tvs-right">
+            <div class="price-box">
+              <div class="price-tag">PRIX EXCEPTIONNEL</div>
+              <div class="price-val">997 000 <span>FCFA</span></div>
+              <div class="price-note">FRET MARITIME ET DOUANE INCLUS</div>
+            </div>
+            <button type="button" class="btn btn-gold" onclick="addToCart('tvs-200')">COMMANDER MAINTENANT</button>
+          </div>
+        </div>
+
+        <!-- Contact & Devis CTA Box -->
+        <div class="cta-contact-card">
+          <div class="cta-phones">
+            <div class="phone-icon-circle">📞</div>
+            <div>
+              <a href="tel:+242068078619" class="big-phone">+242 06 807 86 19</a>
+              <a href="tel:+242057060536" class="big-phone secondary">+242 05 706 05 36</a>
+              <div class="avail-text">À VOTRE ÉCOUTE POUR VOS PROJETS</div>
+            </div>
+          </div>
+
+          <button type="button" class="wa-outline-btn" onclick="openWaModal()">
+            <span class="wa-circle">💬</span>
+            <span>ÉCRIVEZ-NOUS SUR <strong>WHATSAPP</strong></span>
+          </button>
+
+          <div class="cta-quote-box">
+            <div class="quote-txt">
+              <strong>DEMANDEZ VOTRE DEVIS</strong>
+              <span>Réponse rapide et personnalisée</span>
+            </div>
+            <button type="button" class="btn btn-red" onclick="navigate('devis')">DEMANDER UN DEVIS</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESSUS D'INTERVENTION EN 5 ÉTAPES -->
+    <section class="section process-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="line"></span>
+          <h2>NOTRE PROCESSUS D'INTERVENTION</h2>
+          <span class="line"></span>
+        </div>
+        <div class="process-grid">
+          <div class="process-step">
+            <div class="step-num">01</div>
+            <h4>ÉTUDE & CONSEIL</h4>
+            <p>Audit sur site à Pointe-Noire ou à distance et analyse précise de vos besoins.</p>
+          </div>
+          <div class="process-step">
+            <div class="step-num">02</div>
+            <h4>PROPOSITION</h4>
+            <p>Devis détaillé transparent et architecture technique adaptée à votre budget.</p>
+          </div>
+          <div class="process-step">
+            <div class="step-num">03</div>
+            <h4>INSTALLATION</h4>
+            <p>Mise en œuvre planifiée selon les spécifications, le site et le périmètre convenu.</p>
+          </div>
+          <div class="process-step">
+            <div class="step-num">04</div>
+            <h4>TEST & FORMATION</h4>
+            <p>Mise en service complète, tests de charge et formation à l'utilisation mobile/PC.</p>
+          </div>
+          <div class="process-step">
+            <div class="step-num">05</div>
+            <h4>SUIVI & MAINTENANCE</h4>
+            <p>Support technique continu 24/7 et maintenance préventive & corrective.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- VIEW: À PROPOS -->
+  <section id="view-apropos" class="page-view">
+    <div class="container section">
+      <div class="section-heading">
+        <span class="line"></span>
+        <h2>À PROPOS DE MBKD MULTITECH</h2>
+        <span class="line"></span>
+      </div>
+      <div class="about-grid">
+        <div class="card">
+          <h3>Votre Partenaire Stratégique au Congo</h3>
+          <p>Basée au <strong>Centre-ville de Pointe-Noire (derrière ex Bouda Bar, 39 Rue Atali)</strong>, <strong>MBKD MULTITECH</strong> est une société d'ingénierie, de solutions techniques et une centrale d'achat internationale opérant sur l'axe <strong>Chine – Congo – International</strong>.</p>
+          <p>Nous accompagnons les particuliers, PME, grandes industries, ONG, institutions publiques ainsi que les acteurs des secteurs <strong>Mines et Pétrole & Gaz</strong> dans la sécurisation de leurs sites et l'optimisation de leur autonomie énergétique.</p>
+          <div class="stats-row">
+            <div class="stat-box"><strong>10+</strong><span>Domaines d'expertise</span></div>
+            <div class="stat-box"><strong>SUR MESURE</strong><span>Étude des besoins</span></div>
+            <div class="stat-box"><strong>SUR DEVIS</strong><span>Offres adaptées</span></div>
+          </div>
+        </div>
+        <div class="card navy-card">
+          <h3>Nos Engagements Qualité</h3>
+          <ul class="engagements-list">
+            <li>✅ <strong>Sélection des équipements :</strong> Recherche de matériels adaptés aux spécifications et contraintes de chaque projet.</li>
+            <li>✅ <strong>Sourcing direct usine :</strong> Négociation, inspection avant embarquement, fret maritime/aérien et dédouanement jusqu'à Pointe-Noire.</li>
+            <li>✅ <strong>Confidentialité & Sécurité :</strong> Protection stricte des accès clients et architectures réseau sécurisées.</li>
+            <li>✅ <strong>Accompagnement :</strong> Échanges techniques, suivi des demandes et coordination des prestations convenues.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW: NOS SERVICES -->
+  <section id="view-services" class="page-view">
+    <div class="container section">
+      <div class="section-heading">
+        <span class="line"></span>
+        <h2>NOS SERVICES & SOLUTIONS TECHNIQUES</h2>
+        <span class="line"></span>
+      </div>
+      <div class="filter-pills" id="serviceFilters">
+        <button class="pill active" onclick="filterService('all')">Tous les domaines</button>
+        <button class="pill" onclick="filterService('solaire')">Énergie Solaire</button>
+        <button class="pill" onclick="filterService('videosurveillance')">Vidéosurveillance</button>
+        <button class="pill" onclick="filterService('clotures')">Clôtures Électriques</button>
+        <button class="pill" onclick="filterService('acces')">Contrôle d'Accès</button>
+        <button class="pill" onclick="filterService('reseaux')">Informatique & Réseaux</button>
+        <button class="pill" onclick="filterService('industrie')">Équipements Industriels</button>
+        <button class="pill" onclick="filterService('btp')">BTP & Génie Civil</button>
+        <button class="pill" onclick="filterService('sourcing')">Sourcing & Import</button>
+        <button class="pill" onclick="filterService('gps')">Géolocalisation GPS</button>
+        <button class="pill" onclick="filterService('maintenance')">Maintenance</button>
+      </div>
+      <div class="services-detail-grid" id="servicesDetailGrid"></div>
+    </div>
+  </section>
+
+  <!-- VIEW: CATALOGUE -->
+  <section id="view-catalogue" class="page-view">
+    <div class="container section">
+      <div class="section-heading">
+        <span class="line"></span>
+        <h2>CATALOGUE ÉQUIPEMENTS & PROMOTIONS (FCFA)</h2>
+        <span class="line"></span>
+      </div>
+      <div class="filter-pills" id="catalogFilters">
+        <button class="pill active" onclick="filterCatalog('all')">Tout le catalogue</button>
+        <button class="pill" onclick="filterCatalog('promo')">🔥 Promo TVS 200cc</button>
+        <button class="pill" onclick="filterCatalog('solaire')">☀️ Solaire</button>
+        <button class="pill" onclick="filterCatalog('securite')">📹 Sécurité & Clôtures</button>
+        <button class="pill" onclick="filterCatalog('gps')">📍 GPS</button>
+        <button class="pill" onclick="filterCatalog('reseau')">🌐 Réseaux</button>
+        <button class="pill" onclick="filterCatalog('industrie')">⚙️ Industrie & groupes</button>
+        <button class="pill" onclick="filterCatalog('transport')">🚚 Camions & transport</button>
+      </div>
+      <div class="catalog-grid" id="catalogGrid"></div>
+    </div>
+  </section>
+
+  <!-- VIEW: SIMULATEUR SOLAIRE & SÉCURITÉ – MODULE EXPERT -->
+  <section id="view-simulateur" class="page-view">
+    <div class="container section">
+      <div class="section-heading"><span class="line"></span><h2>SIMULATEUR DE DIMENSIONNEMENT SOLAIRE & SÉCURITÉ</h2><span class="line"></span></div>
+      <p class="sim-intro">Outil de pré-dimensionnement technique MBKD MULTITECH. Configurez votre projet, ajoutez autant d'équipements que nécessaire et obtenez une nomenclature indicative.</p>
+      <div class="sim-tabs"><button class="sim-tab active" onclick="switchSimTab('solar',this)">☀️ Dimensionnement solaire</button><button class="sim-tab" onclick="switchSimTab('security',this)">🛡️ Sécurité électronique</button></div>
+      <div id="simSolarPanel" class="sim-panel">
+        <div class="sim-layout sim-layout-wide">
+          <div class="card sim-form-card">
+            <h3>1. Informations générales du projet</h3>
+            <div class="form-row-2">
+              <div class="form-group"><label for="simProjectName">Nom du projet</label><input id="simProjectName" placeholder="Ex. Villa familiale" oninput="runSimulation()"></div>
+              <div class="form-group"><label for="simSiteType">Type de site</label><select id="simSiteType" onchange="runSimulation()"><option>Maison</option><option>Villa</option><option>Bureau</option><option>Commerce</option><option>Hôtel</option><option>Industrie</option><option>Site isolé</option><option>ONG / Institution</option></select></div>
+            </div>
+            <div class="form-row-2">
+              <div class="form-group"><label for="simLocation">Localisation</label><input id="simLocation" value="Pointe-Noire, Congo" oninput="runSimulation()"></div>
+              <div class="form-group"><label for="simPhase">Alimentation électrique</label><select id="simPhase" onchange="runSimulation()"><option value="mono">Monophasé</option><option value="tri">Triphasé</option></select></div>
+            </div>
+            <div class="form-row-2">
+              <div class="form-group"><label for="simVoltage">Tension batterie</label><select id="simVoltage" onchange="runSimulation()"><option value="12">12 V</option><option value="24">24 V</option><option value="48" selected>48 V</option><option value="96">96 V</option><option value="other">Autre tension</option></select></div>
+              <div class="form-group"><label for="simAutonomy">Autonomie souhaitée</label><select id="simAutonomy" onchange="runSimulation()"><option value="6">6 heures</option><option value="12" selected>12 heures</option><option value="24">24 heures</option><option value="48">48 heures</option><option value="custom">Personnalisée</option></select></div>
+            </div>
+            <div class="form-row-2" id="simCustomAutonomyRow" hidden><div class="form-group"><label for="simCustomAutonomy">Autonomie personnalisée (heures)</label><input id="simCustomAutonomy" type="number" min="1" max="240" value="18" oninput="runSimulation()"></div></div>
+            <div class="form-row-2" id="simCustomVoltageRow" hidden><div class="form-group"><label for="simCustomVoltage">Autre tension batterie (V)</label><input id="simCustomVoltage" type="number" min="12" max="1000" value="48" oninput="runSimulation()"></div></div>
+            <div class="form-row-2"><div class="form-group"><label for="simUsePeriod">Période principale d'utilisation</label><select id="simUsePeriod" onchange="runSimulation()"><option value="24">24 h/24</option><option value="night">Principalement la nuit</option><option value="day">Principalement le jour</option></select></div><div class="form-group"><label for="simPowerFactor">Facteur de puissance indicatif</label><input id="simPowerFactor" type="number" min="0.6" max="1" step="0.01" value="0.8" oninput="runSimulation()"></div></div>
+            <div class="form-row-2">
+              <div class="form-group"><label for="simSource">Source complémentaire</label><select id="simSource" onchange="runSimulation()"><option>Réseau électrique</option><option>Groupe électrogène</option><option>Réseau + groupe électrogène</option><option>Aucune (site autonome)</option></select></div>
+              <div class="form-group"><label for="simBatteryType">Technologie batterie</label><select id="simBatteryType" onchange="runSimulation()"><option value="lithium">Lithium LiFePO4 (DoD 80%)</option><option value="gel">Gel / plomb (DoD 50%)</option></select></div>
+            </div>
+            <div class="form-row-2">
+              <div class="form-group"><label for="simSunHours">Heures solaires utiles / jour</label><input id="simSunHours" type="number" min="1" max="8" step="0.1" value="4.5" oninput="runSimulation()"></div>
+              <div class="form-group"><label for="simPanelWatt">Puissance d'un panneau (Wc)</label><input id="simPanelWatt" type="number" min="100" max="800" step="10" value="550" oninput="runSimulation()"></div>
+            </div>
+            <div class="form-row-2">
+              <div class="form-group"><label for="simBatteryModule">Capacité d'un module batterie (kWh)</label><input id="simBatteryModule" type="number" min="0.5" max="30" step="0.1" value="5.12" oninput="runSimulation()"></div>
+              <div class="form-group"><label for="simSimultaneity">Coefficient de simultanéité (%)</label><input id="simSimultaneity" type="number" min="10" max="100" value="80" oninput="runSimulation()"></div>
+            </div>
+            <hr class="divider">
+            <div class="sim-section-title"><h3>2. Liste des appareils à alimenter</h3><button class="btn btn-outline-dark btn-small" type="button" onclick="addAppliance()">＋ Ajouter un appareil</button></div>
+            <p class="sim-help">Ajout illimité : indiquez la puissance réelle de la plaque signalétique si elle est connue. Les heures et jours d'utilisation servent à calculer la consommation moyenne quotidienne.</p>
+            <div class="table-wrap"><table class="sim-table"><thead><tr><th>Appareil / désignation</th><th>Catégorie</th><th>W</th><th>Qté</th><th>h/j</th><th>j/sem.</th><th></th></tr></thead><tbody id="applianceRows"></tbody></table></div>
+            <div class="sim-add-presets"><button type="button" onclick="addPreset('Ampoule LED','Éclairage',10)">+ Ampoule LED</button><button type="button" onclick="addPreset('Téléviseur','Multimédia',100)">+ Téléviseur</button><button type="button" onclick="addPreset('Réfrigérateur','Froid',200)">+ Réfrigérateur</button><button type="button" onclick="addPreset('Congélateur','Froid',300)">+ Congélateur</button><button type="button" onclick="addPreset('Split 1,5 CV','Climatisation',1500)">+ Split 1,5 CV</button><button type="button" onclick="addPreset('Pompe à eau','Pompage',1500)">+ Pompe à eau</button></div>
+            <div class="sim-toolbar"><button class="btn btn-outline-dark btn-small" type="button" onclick="document.getElementById('applianceImport').click()">Importer CSV</button><input id="applianceImport" type="file" accept=".csv,text/csv" hidden onchange="importAppliances(event)"><button class="btn btn-outline-dark btn-small" type="button" onclick="exportAppliances()">Exporter appareils CSV</button><button class="btn btn-outline-dark btn-small" type="button" onclick="clearAppliances()">Vider la liste</button></div>
+          </div>
+          <div class="card result-card sim-result-sticky"><h3>3. Résultats du pré-dimensionnement</h3><div id="simResults" class="sim-results-box"></div><div class="sim-actions"><button type="button" class="btn btn-red" onclick="transferSimToQuote()">GÉNÉRER UN DEVIS</button><button type="button" class="btn btn-wa" onclick="sendSimWhatsApp()">ENVOYER SUR WHATSAPP</button><button type="button" class="btn btn-outline-dark" onclick="printSimReport()">PDF / IMPRIMER</button><button type="button" class="btn btn-outline-dark" onclick="saveSimProject()">SAUVEGARDER LE PROJET</button></div><div class="sim-saved"><label for="savedSimProjects">Projets sauvegardés sur cet appareil</label><div class="sim-saved-row"><select id="savedSimProjects"><option value="">Choisir un projet</option></select><button class="btn btn-outline-dark btn-small" onclick="loadSimProject()">Charger</button><button class="btn btn-outline-dark btn-small" onclick="deleteSimProject()">Supprimer</button></div></div></div>
+        </div>
+      </div>
+      <div id="simSecurityPanel" class="sim-panel" hidden>
+        <div class="sim-layout sim-layout-wide">
+          <div class="card sim-form-card">
+            <h3>1. Configuration de la sécurité électronique</h3>
+            <div class="form-row-2"><div class="form-group"><label for="secProjectName">Nom du projet</label><input id="secProjectName" placeholder="Ex. Sécurisation du site" oninput="runSecuritySimulation()"></div><div class="form-group"><label for="secSiteType">Type de site</label><select id="secSiteType" onchange="runSecuritySimulation()"><option>Maison / Villa</option><option>Bureau / Commerce</option><option>Entrepôt</option><option>Hôtel</option><option>Industrie / Site sensible</option><option>École / Institution</option></select></div></div>
+            <h4>Vidéosurveillance CCTV</h4>
+            <div class="form-row-2"><div class="form-group"><label for="secCameraType">Technologie</label><select id="secCameraType" onchange="runSecuritySimulation()"><option>IP PoE</option><option>Analogique HD (DVR)</option><option>Wi-Fi</option><option>4G autonome</option><option>Mixte</option></select></div><div class="form-group"><label for="secResolution">Résolution</label><select id="secResolution" onchange="runSecuritySimulation()"><option value="2">2 MP</option><option value="4" selected>4 MP</option><option value="5">5 MP</option><option value="8">8 MP / 4K</option></select></div></div>
+            <div class="form-row-2"><div class="form-group"><label for="secIndoor">Caméras intérieures</label><input id="secIndoor" type="number" min="0" value="4" oninput="runSecuritySimulation()"></div><div class="form-group"><label for="secOutdoor">Caméras extérieures</label><input id="secOutdoor" type="number" min="0" value="4" oninput="runSecuritySimulation()"></div></div>
+            <div class="form-row-2"><div class="form-group"><label for="secRetention">Conservation des images (jours)</label><input id="secRetention" type="number" min="1" max="90" value="30" oninput="runSecuritySimulation()"></div><div class="form-group"><label for="secBitrate">Débit moyen par caméra (Mb/s)</label><input id="secBitrate" type="number" min="0.5" max="20" step="0.5" value="4" oninput="runSecuritySimulation()"></div></div>
+            <div class="form-row-2"><div class="form-group"><label for="secRecording">Mode d'enregistrement</label><select id="secRecording" onchange="runSecuritySimulation()"><option value="1">Continu 24 h/24</option><option value="0.35">Détection de mouvement (estimation)</option></select></div><div class="form-group"><label for="secNvrChannels">Voies NVR / DVR disponibles</label><select id="secNvrChannels" onchange="runSecuritySimulation()"><option value="4">4 voies</option><option value="8" selected>8 voies</option><option value="16">16 voies</option><option value="32">32 voies</option><option value="64">64 voies</option><option value="128">128 voies</option></select></div></div>
+            <h4>Contrôle d'accès</h4><div class="form-row-2"><div class="form-group"><label for="secDoors">Portes à contrôler</label><input id="secDoors" type="number" min="0" value="2" oninput="runSecuritySimulation()"></div><div class="form-group"><label for="secUsers">Utilisateurs / badges</label><input id="secUsers" type="number" min="0" value="30" oninput="runSecuritySimulation()"></div></div><div class="form-row-2"><div class="form-group"><label for="secAccessType">Type de lecteur</label><select id="secAccessType" onchange="runSecuritySimulation()"><option>Badge RFID</option><option>Biométrique</option><option>Code PIN</option><option>Biométrie + badge</option></select></div><div class="form-group"><label for="secLocks">Serrures électromagnétiques</label><input id="secLocks" type="number" min="0" value="2" oninput="runSecuritySimulation()"></div></div>
+            <h4>Clôture électrique</h4><div class="form-row-2"><div class="form-group"><label for="secFenceLength">Longueur du périmètre (m)</label><input id="secFenceLength" type="number" min="0" value="100" oninput="runSecuritySimulation()"></div><div class="form-group"><label for="secFenceLines">Nombre de lignes de fils</label><input id="secFenceLines" type="number" min="1" max="20" value="6" oninput="runSecuritySimulation()"></div></div><div class="form-row-2"><div class="form-group"><label for="secFencePosts">Poteaux (quantité, si connue)</label><input id="secFencePosts" type="number" min="0" value="0" oninput="runSecuritySimulation()"></div><div class="form-group"><label for="secGates">Portails / accès</label><input id="secGates" type="number" min="0" value="1" oninput="runSecuritySimulation()"></div></div><div class="form-row-2"><div class="form-group"><label for="secAlarm">Sirènes / feux clignotants</label><input id="secAlarm" type="number" min="0" value="1" oninput="runSecuritySimulation()"></div><div class="form-group"><label for="secIntrusion">Détecteurs anti-intrusion</label><input id="secIntrusion" type="number" min="0" value="4" oninput="runSecuritySimulation()"></div></div>
+            <h4>Alimentation de secours & options</h4><div class="form-row-2"><div class="form-group"><label for="secBackupHours">Autonomie secours (heures)</label><input id="secBackupHours" type="number" min="0" value="4" oninput="runSecuritySimulation()"></div><div class="form-group"><label for="secRemote">Accès à distance</label><select id="secRemote" onchange="runSecuritySimulation()"><option>Oui – application mobile</option><option>Non</option></select></div></div>
+          </div>
+          <div class="card result-card sim-result-sticky"><h3>2. Nomenclature & résultats sécurité</h3><div id="securityResults" class="sim-results-box"></div><div class="sim-actions"><button type="button" class="btn btn-red" onclick="transferSecurityToQuote()">GÉNÉRER UN DEVIS</button><button type="button" class="btn btn-wa" onclick="sendSecurityWhatsApp()">ENVOYER SUR WHATSAPP</button><button type="button" class="btn btn-outline-dark" onclick="printSecurityReport()">PDF / IMPRIMER</button></div></div>
+        </div>
+      </div>
+      <p class="sim-disclaimer">Note technique : les résultats sont indicatifs et constituent un pré-dimensionnement. Le choix définitif des équipements, protections, sections de câbles, capacités de stockage et implantations doit être validé par un technicien qualifié après visite du site et vérification des fiches fabricants et normes applicables. Les prix ne sont pas calculés automatiquement : devis MBKD sur la base des références retenues.</p>
+    </div>
+  </section>
+
+  <!-- VIEW: SUIVI CHINE-CONGO & SAV 24/7 -->
+  <section id="view-suivi" class="page-view">
+    <div class="container section">
+      <div class="section-heading">
+        <span class="line"></span>
+        <h2>PORTAIL CLIENT : SUIVI SOURCING CHINE–CONGO & SAV 24/7</h2>
+        <span class="line"></span>
+      </div>
+      <div class="about-grid">
+        <div class="card">
+          <h3>🚢 Suivi d'Expédition Internationale</h3>
+          <p>Suivez l'acheminement de vos commandes et conteneurs (Chine → Port Autonome de Pointe-Noire).</p>
+          <div class="track-input-row">
+            <input type="text" id="trackingCode" placeholder="Saisir votre référence de suivi" value="" />
+            <button type="button" class="btn btn-primary" onclick="trackShipment()">RECHERCHER</button>
+          </div>
+          <div class="demo-codes">Exemples de démonstration (données fictives) : <button type="button" class="link-btn" onclick="setTrack('MBKD-CN-2026-884')">MBKD-CN-2026-884</button> • <button type="button" class="link-btn" onclick="setTrack('MBKD-TVS-2026-109')">MBKD-TVS-2026-109</button></div>
+          <div id="trackingResult" class="tracking-timeline"></div>
+        </div>
+
+        <div class="card">
+          <h3>🛠️ Ticket d'Intervention & Maintenance 24/7</h3>
+          <form onsubmit="submitTicket(event)">
+            <div class="form-group">
+              <label>Nom / Entreprise</label>
+              <input type="text" id="ticketName" required placeholder="Votre nom ou société" />
+            </div>
+            <div class="form-group">
+              <label>Téléphone / WhatsApp</label>
+              <input type="tel" id="ticketPhone" required placeholder="+242 06 ..." />
+            </div>
+            <div class="form-group">
+              <label>Domaine concerné</label>
+              <select id="ticketDomain">
+                <option>Énergie Solaire / Onduleur</option>
+                <option>Vidéosurveillance / NVR</option>
+                <option>Clôture Électrique / Contrôle d'Accès</option>
+                <option>Informatique & Réseaux</option>
+                <option>Équipement Industriel / Moto TVS</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Description du besoin ou de la panne</label>
+              <textarea id="ticketDesc" rows="3" required placeholder="Décrivez brièvement votre demande..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-red full-w">OUVRIR UN TICKET D'INTERVENTION</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW: DEMANDE DE DEVIS PROFORMA -->
+  <section id="view-devis" class="page-view">
+    <div class="container section">
+      <div class="section-heading">
+        <span class="line"></span>
+        <h2>GÉNÉRATEUR DE DEVIS PROFORMA OFFICIEL</h2>
+        <span class="line"></span>
+      </div>
+      <div class="about-grid">
+        <div class="card">
+          <h3>Informations du Client</h3>
+          <div class="form-group">
+            <label>Nom complet ou Raison sociale *</label>
+            <input type="text" id="quoteClientName" placeholder="Ex: Société Congo Logistique SARL" oninput="renderQuotePreview()" />
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label>Téléphone / WhatsApp *</label>
+              <input type="tel" id="quoteClientPhone" placeholder="+242 06 ..." oninput="renderQuotePreview()" />
+            </div>
+            <div class="form-group">
+              <label>Ville / Quartier</label>
+              <input type="text" id="quoteClientCity" value="Pointe-Noire" oninput="renderQuotePreview()" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Notes ou spécifications particulières</label>
+            <textarea id="quoteNotes" rows="3" placeholder="Précisez vos besoins d'installation ou de livraison..." oninput="renderQuotePreview()"></textarea>
+          </div>
+          <div class="quote-btns">
+            <button type="button" class="btn btn-primary" onclick="window.print()">🖨️ IMPRIMER / EXPORTER PDF</button>
+            <button type="button" class="btn btn-wa" onclick="sendQuoteWhatsApp()">📲 TRANSMETTRE SUR WHATSAPP</button>
+            <button type="button" class="btn btn-primary" style="background:#0284C7;" onclick="sendQuoteEmail()">✉️ ENVOYER PAR EMAIL</button>
+          </div>
+        </div>
+
+        <div class="card proforma-paper" id="proformaPaper">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- VIEW: FLYERS & CATALOGUES OFFICIELS -->
+  <section id="view-flyers" class="page-view">
+    <div class="container section">
+      <div class="section-heading">
+        <span class="line"></span>
+        <h2>PLAQUETTES, FLYERS & CATALOGUES OFFICIELS MBKD</h2>
+        <span class="line"></span>
+      </div>
+      <p style="text-align:center; color:var(--muted); margin-bottom:28px;">
+        Consultez, téléchargez ou partagez nos supports de communication officiels pour découvrir l'ensemble de nos solutions au Congo.
+      </p>
+
+      <div class="flyers-grid">
+        <!-- Flyer 1: Corporate -->
+        <div class="flyer-card">
+          <img src="assets/flyer-corporate.png" alt="Affiche Corporate MBKD Multitech" />
+          <div class="flyer-body">
+            <h3>Plaquette Corporate & Multidisciplinaire</h3>
+            <p>Présentation globale de nos 10 domaines d'expertise, de notre centrale d'achat et de nos agences à Pointe-Noire.</p>
+            <div class="flyer-actions">
+              <a href="assets/flyer-corporate.png" target="_blank" class="btn btn-primary" style="flex:1;">🔍 VOIR EN HAUTE DÉFINITION</a>
+              <a href="assets/flyer-corporate.png" download class="btn btn-outline">⬇</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Flyer 2: Vidéosurveillance -->
+        <div class="flyer-card">
+          <img src="assets/flyer-videosurveillance.png" alt="Brochure Vidéosurveillance" />
+          <div class="flyer-body">
+            <h3>Brochure Vidéosurveillance & Sécurité</h3>
+            <p>Caméras IP/4K, NVR, vision nocturne couleur, accès mobile et solutions de stockage sécurisées.</p>
+            <div class="flyer-actions">
+              <a href="assets/flyer-videosurveillance.png" target="_blank" class="btn btn-primary" style="flex:1;">🔍 VOIR EN HAUTE DÉFINITION</a>
+              <a href="assets/flyer-videosurveillance.png" download class="btn btn-outline">⬇</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Flyer 3: Solaire -->
+        <div class="flyer-card">
+          <img src="assets/flyer-solaire.png" alt="Solutions Solaires Complètes" />
+          <div class="flyer-body">
+            <h3>Catalogue Énergie Solaire & Kits Hybrides</h3>
+            <p>Panneaux monocristallins 550W, onduleurs MPPT, batteries Gel/Lithium et lampadaires autonomes.</p>
+            <div class="flyer-actions">
+              <a href="assets/flyer-solaire.png" target="_blank" class="btn btn-primary" style="flex:1;">🔍 VOIR EN HAUTE DÉFINITION</a>
+              <a href="assets/flyer-solaire.png" download class="btn btn-outline">⬇</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Flyer 4: Promotion Moto TVS -->
+        <div class="flyer-card promo-highlight">
+          <img src="assets/flyer-tvs.png" alt="Promotion Moto Tricycle TVS 200cc" />
+          <div class="flyer-body">
+            <h3>🔥 Promotion Moto Tricycle TVS 200cc (6 Places)</h3>
+            <p>Rendu Pointe-Noire à 997 000 FCFA (fret maritime et douane inclus). Modalités de paiement échelonné disponibles.</p>
+            <div class="flyer-actions">
+              <a href="assets/flyer-tvs.png" target="_blank" class="btn btn-red" style="flex:1;">🔍 VOIR LA PROMO</a>
+              <button type="button" class="btn btn-wa" onclick="addToCart('tvs-200'); navigate('devis');">+ DEVIS</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Flyer 5: Sourcing Global -->
+        <div class="flyer-card">
+          <img src="assets/flyer-sourcing.png" alt="Sourcing Global Chine-Congo" />
+          <div class="flyer-body">
+            <h3>Centrale d'Achat & Sourcing Global Chine-Congo</h3>
+            <p>Importation de véhicules, groupes électrogènes, équipements industriels, hangars métalliques et outillage lourd.</p>
+            <div class="flyer-actions">
+              <a href="assets/flyer-sourcing.png" target="_blank" class="btn btn-primary" style="flex:1;">🔍 VOIR EN HAUTE DÉFINITION</a>
+              <a href="assets/flyer-sourcing.png" download class="btn btn-outline">⬇</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Flyer 6: Sécurité & Énergie Globale -->
+        <div class="flyer-card">
+          <img src="assets/flyer-securite.png" alt="Sécurité et Énergie au Congo" />
+          <div class="flyer-body">
+            <h3>Sécurité, Énergie & Performance</h3>
+            <p>Clôtures électriques haute dissuasion, contrôle d'accès biométrique et accompagnement personnalisé 24/7.</p>
+            <div class="flyer-actions">
+              <a href="assets/flyer-securite.png" target="_blank" class="btn btn-primary" style="flex:1;">🔍 VOIR EN HAUTE DÉFINITION</a>
+              <a href="assets/flyer-securite.png" download class="btn btn-outline">⬇</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Nouveaux visuels : camions-bennes HOWO -->
+        <div class="flyer-card">
+          <img src="assets/howo-6x4-20m3.webp" alt="Camion-benne HOWO 6x4 benne 20 m3 rendu Pointe-Noire" />
+          <div class="flyer-body"><h3>Camion-benne HOWO 6×4 – 20 m³</h3><p>29 278 250 FCFA rendu Pointe-Noire, achat + transport + douane. Paiement : 21 778 250 FCFA à la commande et 7 500 000 FCFA à l'arrivée au port. Délai annoncé : 6 à 8 semaines.</p><div class="flyer-actions"><a href="assets/howo-6x4-20m3.webp" target="_blank" class="btn btn-primary" style="flex:1;">VOIR L’AFFICHE</a><button type="button" class="btn btn-wa" onclick="addToCart('howo-6x4-20m3'); navigate('devis');">+ DEVIS</button></div></div>
+        </div>
+        <div class="flyer-card">
+          <img src="assets/howo-8x4nx-40m3.webp" alt="Camion-benne HOWO 8x4 NX benne 40 m3 rendu Pointe-Noire" />
+          <div class="flyer-body"><h3>Camion-benne HOWO 8×4 NX – 40 m³</h3><p>39 700 800 FCFA rendu Pointe-Noire, achat + transport + douane. Paiement : 30 200 800 FCFA à la commande et 9 500 000 FCFA à l'arrivée au port. Délai annoncé : 6 à 8 semaines.</p><div class="flyer-actions"><a href="assets/howo-8x4nx-40m3.webp" target="_blank" class="btn btn-primary" style="flex:1;">VOIR L’AFFICHE</a><button type="button" class="btn btn-wa" onclick="addToCart('howo-8x4nx-40m3'); navigate('devis');">+ DEVIS</button></div></div>
+        </div>
+        <div class="flyer-card">
+          <img src="assets/groupe-perkins-40kva-ats.webp" alt="Groupe électrogène Perkins 40 kVA avec ATS" />
+          <div class="flyer-body"><h3>Groupe électrogène Perkins 40 kVA – ATS</h3><p>9 163 600 FCFA, livraison clé en main selon l’offre affichée. Groupe insonorisé, contrôleur Smartgen HGM6120N et réservoir 8 heures.</p><div class="flyer-actions"><a href="assets/groupe-perkins-40kva-ats.webp" target="_blank" class="btn btn-primary" style="flex:1;">VOIR L’AFFICHE</a><button type="button" class="btn btn-wa" onclick="addToCart('gen-perkins-40kva-ats'); navigate('devis');">+ DEVIS</button></div></div>
+        </div>
+        <div class="flyer-card">
+          <img src="assets/groupe-weichai-40kva.webp" alt="Groupe électrogène Weichai diesel 40 kVA" />
+          <div class="flyer-body"><h3>Groupe électrogène Weichai 40 kVA</h3><p>5 365 000 FCFA, livraison clé en main selon l’offre affichée. Moteur Weichai, alternateur Leroy Somer, version silencieuse.</p><div class="flyer-actions"><a href="assets/groupe-weichai-40kva.webp" target="_blank" class="btn btn-primary" style="flex:1;">VOIR L’AFFICHE</a><button type="button" class="btn btn-wa" onclick="addToCart('gen-weichai-40kva'); navigate('devis');">+ DEVIS</button></div></div>
+        </div>
+        <div class="flyer-card">
+          <img src="assets/flyer-sourcing-global-mbkd.webp" alt="Flyer MBKD sourcing Chine Congo international" />
+          <div class="flyer-body"><h3>Sourcing global Chine – Congo – International</h3><p>Transport aérien et maritime, accompagnement sourcing, contrôle qualité et livraison au Congo. Tarifs et délais selon nature, poids, volume et destination de la marchandise.</p><div class="flyer-actions"><a href="assets/flyer-sourcing-global-mbkd.webp" target="_blank" class="btn btn-primary" style="flex:1;">VOIR L’AFFICHE</a><button type="button" class="btn btn-wa" onclick="openWaModal('Bonjour MBKD MULTITECH, je souhaite obtenir une cotation de sourcing Chine–Congo.');">CONTACTER</button></div></div>
+        </div>
+
+        <!-- Flyer 7: Solutions Intelligentes & Durables -->
+        <div class="flyer-card">
+          <img src="assets/flyer-solutions-durables.png" alt="Solutions Intelligentes et Durables" />
+          <div class="flyer-body">
+            <h3>Solutions Intelligentes pour un Avenir Sûr & Durable</h3>
+            <p>Synergie Énergie Solaire, Clôtures Électriques, Vidéosurveillance autonome et Approvisionnement international.</p>
+            <div class="flyer-actions">
+              <a href="assets/flyer-solutions-durables.png" target="_blank" class="btn btn-primary" style="flex:1;">🔍 VOIR EN HAUTE DÉFINITION</a>
+              <a href="assets/flyer-solutions-durables.png" download class="btn btn-outline">⬇</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW: PROJET & DÉPLOIEMENT -->
+  <section id="view-projet" class="page-view">
+    <div class="container section">
+      <div class="section-heading">
+        <span class="line"></span>
+        <h2>PILOTAGE DU PROJET E-COMMERCE & RECETTE</h2>
+        <span class="line"></span>
+      </div>
+
+      <!-- 16. FICHE DE CONFIGURATION VALIDÉE -->
+      <div class="config-card">
+        <h3>📋 16. Fiche de Configuration Validée</h3>
+        <div class="config-grid">
+          <div class="cfg-item"><span>Entreprise</span><strong>MBKD MULTITECH</strong></div>
+          <div class="cfg-item"><span>Domaine</span><strong>mbkdmultitech.com</strong></div>
+          <div class="cfg-item"><span>Design</span><strong>Premium corporate</strong></div>
+          <div class="cfg-item"><span>Technologie</span><strong>WordPress + WooCommerce</strong></div>
+          <div class="cfg-item"><span>Catalogue</span><strong>1 000 produits</strong></div>
+          <div class="cfg-item"><span>Langues</span><strong>FR / EN / ZH</strong></div>
+          <div class="cfg-item"><span>Devises</span><strong>XAF / USD / EUR</strong></div>
+          <div class="cfg-item"><span>Administration</span><strong>Personnalisée</strong></div>
+          <div class="cfg-item highlight"><span>Délai cible</span><strong>16 semaines</strong></div>
+        </div>
+      </div>
+
+      <!-- 15. DÉCOUPAGE DU PROJET EN DEUX VERSIONS -->
+      <div class="roadmap-grid">
+        <div class="roadmap-card v1">
+          <span class="rm-badge">VERSION 1 – LANCEMENT COMMERCIAL</span>
+          <h3>Mise en service rapide des fonctions commerciales</h3>
+          <ul class="rm-list">
+            <li>✓ Site institutionnel complet</li>
+            <li>✓ 10 domaines d'expertise</li>
+            <li>✓ Catalogue de 1 000 produits</li>
+            <li>✓ Boutique et panier connectés</li>
+            <li>✓ Paiements compatibles</li>
+            <li>✓ Gestion multidevises (XAF / USD / EUR)</li>
+            <li>✓ Trois langues (FR / EN / ZH)</li>
+            <li>✓ Espace client</li>
+            <li>✓ Tableau de bord administrateur</li>
+            <li>✓ Gestion des commandes et devis</li>
+          </ul>
+        </div>
+
+        <div class="roadmap-card v2">
+          <span class="rm-badge">VERSION 2 – ÉVOLUTION MÉTIER</span>
+          <h3>Extension logistique, fournisseurs et CRM avancé</h3>
+          <ul class="rm-list">
+            <li>⚡ Gestion avancée des fournisseurs</li>
+            <li>⚡ Portail fournisseurs internationaux</li>
+            <li>⚡ Gestion approfondie des achats</li>
+            <li>⚡ Gestion multi-entrepôts</li>
+            <li>⚡ CRM commercial avancé</li>
+            <li>⚡ Comptabilité et rapprochements financiers</li>
+            <li>⚡ Gestion logistique avancée</li>
+            <li>⚡ Application mobile éventuelle</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- CHECKLIST INTERACTIVE DE RECETTE -->
+      <div class="checklist-box">
+        <div class="chk-header">
+          <div>
+            <h3>✅ Liste de Contrôle Avant Mise en Production</h3>
+            <p style="font-size:13px; color:var(--muted);">Cochez chaque étape validée (sauvegarde automatique dans votre navigateur) :</p>
+          </div>
+          <div class="chk-actions">
+            <span id="checklistProgress" class="chk-counter">0 / 15 validés</span>
+            <button type="button" class="btn btn-primary" onclick="copyChecklistText()">📋 Copier la liste</button>
+          </div>
+        </div>
+        <div class="progress-bar-bg">
+          <div id="checklistBar" class="progress-bar-fill" style="width: 0%;"></div>
+        </div>
+        <div id="deployChecklistGrid" class="checklist-grid"></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- VIEW: DEMANDE DE SOURCING CLIENT -->
+  <section id="view-sourcing" class="page-view">
+    <div class="container section">
+      <div class="section-heading"><span class="line"></span><h2>FORMULAIRE DE DEMANDE DE SOURCING</h2><span class="line"></span></div>
+      <p style="max-width:850px;margin:0 auto 24px;text-align:center;color:var(--muted);">Présentez votre besoin d'achat ou d'approvisionnement. MBKD MULTITECH étudiera votre demande et vous contactera pour préparer une proposition commerciale.</p>
+      <form class="card sourcing-request-form" id="sourcingRequestForm" onsubmit="submitSourcingRequest(event)">
+        <h3>1. Informations du client</h3>
+        <div class="form-row-2">
+          <div class="form-group"><label for="srcClientType">Type de client *</label><select id="srcClientType" required><option value="">Sélectionner</option><option>Particulier</option><option>Entreprise</option><option>Administration publique</option><option>ONG / Institution</option><option>Industrie / Mine / Pétrole</option></select></div>
+          <div class="form-group"><label for="srcCompany">Nom complet / Raison sociale *</label><input id="srcCompany" required placeholder="Votre nom ou entreprise"></div>
+        </div>
+        <div class="form-row-2">
+          <div class="form-group"><label for="srcContact">Nom du responsable / Contact</label><input id="srcContact" placeholder="Nom et prénom"></div>
+          <div class="form-group"><label for="srcPhone">Téléphone / WhatsApp *</label><input id="srcPhone" type="tel" required placeholder="+242 ..."></div>
+        </div>
+        <div class="form-row-2">
+          <div class="form-group"><label for="srcEmail">Adresse email</label><input id="srcEmail" type="email" placeholder="nom@entreprise.com"></div>
+          <div class="form-group"><label for="srcCountry">Pays et ville de résidence *</label><input id="srcCountry" required placeholder="Ex. Pointe-Noire, République du Congo"></div>
+        </div>
+        <h3 style="margin-top:26px;">2. Votre besoin en approvisionnement</h3>
+        <div class="form-row-2">
+          <div class="form-group"><label for="srcCategory">Catégorie de produits *</label><select id="srcCategory" required><option value="">Sélectionner</option><option>Équipements industriels / pièces de rechange</option><option>Équipements électriques et électroniques</option><option>Solaire / énergie</option><option>Groupes électrogènes</option><option>Informatique / télécommunications</option><option>Vidéosurveillance / sécurité</option><option>Automobile / motos / engins</option><option>BTP / machines de chantier</option><option>Agriculture</option><option>Fournitures professionnelles</option><option>Autre</option></select></div>
+          <div class="form-group"><label for="srcOrigin">Pays d'approvisionnement souhaité</label><select id="srcOrigin"><option>Chine (préférence)</option><option>International – meilleur fournisseur</option><option>Europe</option><option>Turquie</option><option>Émirats arabes unis</option><option>Inde</option><option>Pas de préférence</option></select></div>
+        </div>
+        <div class="form-group"><label for="srcProduct">Désignation précise des produits / équipements *</label><textarea id="srcProduct" rows="3" required placeholder="Décrivez les produits, marques, références ou modèles recherchés..."></textarea></div>
+        <div class="form-row-2">
+          <div class="form-group"><label for="srcQuantity">Quantité souhaitée *</label><input id="srcQuantity" required placeholder="Ex. 10 unités, 2 conteneurs..."></div>
+          <div class="form-group"><label for="srcBudget">Budget estimatif</label><input id="srcBudget" placeholder="Montant et devise (FCFA, USD, EUR...)"></div>
+        </div>
+        <div class="form-row-2">
+          <div class="form-group"><label for="srcDelivery">Lieu de livraison souhaité *</label><input id="srcDelivery" required placeholder="Ex. Port de Pointe-Noire / livraison sur site"></div>
+          <div class="form-group"><label for="srcDeadline">Délai souhaité</label><input id="srcDeadline" placeholder="Ex. urgent, 30 jours, flexible..."></div>
+        </div>
+        <div class="form-group"><label for="srcSpecs">Spécifications techniques, normes et exigences</label><textarea id="srcSpecs" rows="3" placeholder="Dimensions, puissance, tension, matière, marque, fiche technique, garantie, certification..."></textarea></div>
+        <div class="form-group"><label for="srcLogistics">Services souhaités</label><select id="srcLogistics"><option>Recherche fournisseur + achat + transport + douane</option><option>Recherche et comparaison de fournisseurs uniquement</option><option>Achat et contrôle qualité</option><option>Transport international et dédouanement</option><option>Livraison clé en main au Congo</option><option>À définir avec MBKD MULTITECH</option></select></div>
+        <div class="form-group"><label for="srcNotes">Informations complémentaires</label><textarea id="srcNotes" rows="3" placeholder="Ajoutez toute précision utile à l'étude de votre demande..."></textarea></div>
+        <div class="sourcing-legal-note"><strong>Information importante :</strong> l'envoi de ce formulaire constitue une demande de sourcing et non une commande ferme ni un contrat d'achat. MBKD MULTITECH vérifiera les informations, la disponibilité, les prix, les délais et les conditions logistiques, puis vous transmettra une proposition commerciale. Aucune commande ne sera engagée sans validation écrite et accord sur le devis.</div>
+        <label class="sourcing-consent"><input type="checkbox" id="srcConsent" required> J'accepte que MBKD MULTITECH utilise ces informations pour traiter ma demande et me recontacter. *</label>
+        <div class="quote-btns" style="margin-top:20px;"><button type="submit" class="btn btn-wa">📲 TRANSMETTRE MA DEMANDE SUR WHATSAPP</button><button type="reset" class="btn btn-outline">EFFACER LE FORMULAIRE</button></div>
+        <p class="form-hint">Après validation, votre demande est enregistrée dans le dossier sourcing. Vous pouvez ensuite poursuivre les échanges dans l'espace de discussion sécurisé ci-dessous.</p>
+      </form>
+      <div class="card sourcing-contract-card">
+        <div><span class="contract-kicker">KING SOURCING · MBKD MULTITECH</span><h3>Contrat de prestation de sourcing & conditions générales</h3><p>Consultez le modèle de contrat et les conditions générales de vente et de livraison. Les champs entre crochets doivent être complétés avant signature.</p></div>
+        <a class="btn btn-outline" href="docs/Contrat_KING_SOURCING_MBKD_et_CGV_modele.docx" download>⬇ Télécharger le contrat (Word)</a>
+      </div>
+      <div class="card sourcing-chat-card">
+        <div class="chat-heading"><div><span class="contract-kicker">ASSISTANCE & SUIVI CLIENT</span><h3>💬 Espace de discussion en ligne</h3><p>Retrouvez les messages échangés avec votre conseiller MBKD au sujet de votre dossier.</p></div><span class="chat-live-pill">● Messagerie dossier</span></div>
+        <div class="form-row-2 chat-access-row">
+          <div class="form-group"><label for="clientChatReference">Référence du dossier *</label><input id="clientChatReference" placeholder="SRC-AAAAMMJJ-XXXXXX"></div>
+          <div class="form-group"><label for="clientChatPhone">Téléphone utilisé à l'inscription *</label><input id="clientChatPhone" type="tel" placeholder="+242 ..."></div>
+        </div>
+        <div class="quote-btns"><button type="button" class="btn btn-primary" onclick="connectClientChat()">OUVRIR MA DISCUSSION</button><span class="form-hint">L'accès est vérifié avec la référence et le téléphone du dossier.</span></div>
+        <div id="clientChatPanel" class="chat-panel" hidden>
+          <div class="chat-panel-top"><strong id="clientChatTitle">Conversation du dossier</strong><span id="clientChatStatus">Connexion…</span></div>
+          <div id="clientChatMessages" class="chat-messages" aria-live="polite"></div>
+          <form class="chat-compose" onsubmit="sendClientChatMessage(event)"><textarea id="clientChatText" rows="2" maxlength="3000" placeholder="Écrivez votre message à MBKD MULTITECH…" required></textarea><button type="submit" class="btn btn-primary">ENVOYER</button></form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="view-admin" class="page-view">
+    <div class="container section">
+      <div class="section-heading"><span class="line"></span><h2>ADMINISTRATION – GESTION DU SOURCING</h2><span class="line"></span></div>
+      <div id="adminLoginPanel" class="card admin-panel"><h3>Connexion Direction / Administration</h3><p>Accès réservé au personnel autorisé de MBKD MULTITECH.</p>
+        <form onsubmit="adminLogin(event)"><div class="form-group"><label for="adminPassword">Mot de passe administrateur</label><input type="password" id="adminPassword" autocomplete="current-password" required></div><button class="btn btn-primary" type="submit">SE CONNECTER</button><p id="adminLoginError" class="admin-error" aria-live="polite"></p></form>
+      </div>
+      <div id="adminDashboard" hidden><div class="admin-toolbar"><div><h3>Tableau de bord des demandes</h3><p>Dossiers de sourcing reçus par le site.</p></div><button class="btn btn-outline" onclick="adminLogout()">Déconnexion</button></div>
+        <div class="admin-stats" id="adminStats"></div>
+        <div class="card admin-filters"><div class="form-row-2"><div class="form-group"><label for="adminSearch">Rechercher dossier, client ou téléphone</label><input id="adminSearch" placeholder="Référence, entreprise..." oninput="filterAdminRequests()"></div><div class="form-group"><label for="adminStatusFilter">Statut</label><select id="adminStatusFilter" onchange="filterAdminRequests()"><option value="">Tous les statuts</option><option>Nouvelle</option><option>En analyse</option><option>Devis envoyé</option><option>En négociation</option><option>Commande confirmée</option><option>Terminée</option><option>Annulée</option></select></div></div><button class="btn btn-outline" onclick="loadAdminRequests()">↻ Actualiser</button></div>
+        <div id="adminRequestList" class="admin-request-list"></div><div id="adminRequestDetail" class="card admin-detail" hidden></div>
+      </div>
+    </div>
+  </section>
+  <!-- VIEW: CONTACT -->
+  <section id="view-contact" class="page-view">
+    <div class="container section">
+      <div class="section-heading">
+        <span class="line"></span>
+        <h2>CONTACTEZ-NOUS DÈS AUJOURD'HUI</h2>
+        <span class="line"></span>
+      </div>
+      <div class="about-grid">
+        <div class="card navy-card">
+          <h3>Coordonnées Officielles – Pointe-Noire</h3>
+          <ul class="contact-list-big">
+            <li>📞 <strong>Ligne Commerciale :</strong> <a href="tel:+242068078619">+242 06 807 86 19</a></li>
+            <li>📞 <strong>Ligne Technique & Sécurité :</strong> <a href="tel:+242057060536">+242 05 706 05 36</a></li>
+            <li>✉️ <strong>Email :</strong> <a href="mailto:mbkdmultitech@gmail.com">mbkdmultitech@gmail.com</a></li>
+            <li>📍 <strong>Adresse :</strong> Centre-ville Pointe-Noire, derrière ex Bouda Bar, 39 Rue Atali – République du Congo</li>
+          </ul>
+          <div class="wa-direct-box">
+            <p>Discutez directement avec un conseiller sur WhatsApp :</p>
+            <div class="wa-dual-btns">
+              <a href="https://wa.me/242068078619?text=Bonjour%20MBKD%20Multitech%2C%20je%20souhaite%20avoir%20des%20informations." target="_blank" rel="noopener" class="btn btn-wa">WhatsApp +242 06 807 86 19</a>
+              <a href="https://wa.me/242057060536?text=Bonjour%20MBKD%20Multitech%2C%20je%20souhaite%20une%20étude%20technique." target="_blank" rel="noopener" class="btn btn-wa">WhatsApp +242 05 706 05 36</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Envoyer un Message Direct</h3>
+          <form onsubmit="submitContactForm(event)">
+            <div class="form-group">
+              <label>Nom complet *</label>
+              <input type="text" required placeholder="Votre nom" />
+            </div>
+            <div class="form-group">
+              <label>Téléphone / WhatsApp *</label>
+              <input type="tel" required placeholder="+242 ..." />
+            </div>
+            <div class="form-group">
+              <label>Sujet</label>
+              <select>
+                <option>Demande d'information / Devis</option>
+                <option>Commande Moto Tricycle TVS 200cc</option>
+                <option>Sourcing & Import Chine – Congo</option>
+                <option>Partenariat / Entreprise / Industrie</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Message *</label>
+              <textarea rows="4" required placeholder="Comment pouvons-nous vous accompagner ?"></textarea>
+            </div>
+            <button type="submit" class="btn btn-red full-w">ENVOYER LE MESSAGE</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>À PROPOS DE NOUS</h4>
+        <p>MBKD MULTITECH est votre partenaire de confiance pour des solutions technologiques, énergétiques et industrielles au Congo. Notre mission : vous offrir des services fiables, innovants et durables.</p>
+      </div>
+      <div>
+        <h4>LIENS RAPIDES</h4>
+        <ul class="footer-links">
+          <li><a href="#accueil" onclick="navigate('accueil')">› Accueil</a></li>
+          <li><a href="#apropos" onclick="navigate('apropos')">› À propos</a></li>
+          <li><a href="#services" onclick="navigate('services')">› Nos services</a></li>
+          <li><a href="#catalogue" onclick="navigate('catalogue')">› Catalogue</a></li>
+          <li><a href="#flyers" onclick="navigate('flyers')">› Flyers & Plaquettes</a></li>
+          <li><a href="#devis" onclick="navigate('devis')">› Demande de devis</a></li>
+          <li><a href="#contact" onclick="navigate('contact')">› Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>CONTACTEZ-NOUS</h4>
+        <ul class="footer-contact">
+          <li>📞 <a href="tel:+242068078619">+242 06 807 86 19</a></li>
+          <li>📞 <a href="tel:+242057060536">+242 05 706 05 36</a></li>
+          <li>✉️ <a href="mailto:mbkdmultitech@gmail.com">mbkdmultitech@gmail.com</a></li>
+          <li>📍 Centre-ville Pointe-Noire<br />Derrière ex Bouda Bar, 39 Rue Atali</li>
+        </ul>
+      </div>
+      <div>
+        <h4>SUIVEZ-NOUS</h4>
+        <div class="footer-socials">
+          <a href="https://facebook.com" target="_blank" rel="noopener" class="f-soc fb">f</a>
+          <button type="button" onclick="openWaModal()" class="f-soc wa">💬</button>
+          <a href="https://tiktok.com" target="_blank" rel="noopener" class="f-soc tt">♪</a>
+        </div>
+        <h4 class="mt-16">NOS ATOUTS</h4>
+        <ul class="footer-links">
+          <li>› Matériel de qualité supérieure</li>
+          <li>› Technologie avancée</li>
+          <li>› Service après-vente réactif</li>
+          <li>› Suivi des demandes et accompagnement</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>© 2026 MBKD MULTITECH – Engineering & Technical Solutions. Tous droits réservés.</span>
+        <button type="button" class="scroll-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CART DRAWER -->
+  <div id="cartDrawer" class="drawer-backdrop" onclick="if(event.target===this) toggleCart()">
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <h3>Votre Sélection / Devis</h3>
+        <button type="button" onclick="toggleCart()">✕</button>
+      </div>
+      <div id="cartItems" class="drawer-body"></div>
+      <div class="drawer-footer">
+        <div class="cart-total-row">
+          <span>Total Estimatif :</span>
+          <strong id="cartTotal">0 FCFA</strong>
+        </div>
+        <button type="button" class="btn btn-red full-w" onclick="toggleCart(); navigate('devis');">FINALISER LE DEVIS PROFORMA</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- WHATSAPP LINE SELECTOR MODAL -->
+  <div id="waModal" class="drawer-backdrop" onclick="if(event.target===this) closeWaModal()">
+    <div class="modal-card">
+      <div class="drawer-header">
+        <h3>💬 Écrire à MBKD Multitech sur WhatsApp</h3>
+        <button type="button" onclick="closeWaModal()">✕</button>
+      </div>
+      <p class="modal-sub">Choisissez la ligne directe souhaitée à Pointe-Noire :</p>
+      <div class="wa-modal-options">
+        <a id="waLink1" href="https://wa.me/242068078619" target="_blank" rel="noopener" class="wa-option-card">
+          <span class="wa-opt-icon">📱</span>
+          <div>
+            <strong>+242 06 807 86 19</strong>
+            <span>Service Commercial, Devis, Promo Moto TVS & Sourcing</span>
+          </div>
+          <span>›</span>
+        </a>
+        <a id="waLink2" href="https://wa.me/242057060536" target="_blank" rel="noopener" class="wa-option-card">
+          <span class="wa-opt-icon">🛠️</span>
+          <div>
+            <strong>+242 05 706 05 36</strong>
+            <span>Ingénierie, Vidéosurveillance, Solaire & Support Technique</span>
+          </div>
+          <span>›</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <a class="floating-contact" href="https://wa.me/242068078619?text=Bonjour%20MBKD%20MULTITECH%2C%20je%20souhaite%20obtenir%20des%20informations%20sur%20vos%20services." target="_blank" rel="noopener" aria-label="Contacter MBKD MULTITECH sur WhatsApp">
+    <span class="floating-contact-icon">◔</span><span>Parlons de votre projet</span>
+  </a>
+  <div id="toast" class="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+name = "mbkd-multitech"
+compatibility_date = "2026-12-16"
+pages_build_output_dir = "."
+[[d1_databases]]
+binding = "DB"
+database_name = "mbkd-sourcing"
+database_id = "A_REMPLACER_PAR_ID_D1"
