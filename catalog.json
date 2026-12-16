@@ -1,0 +1,100 @@
+[
+  {
+    "id": "tvs-200",
+    "cat": "promo",
+    "title": "Moto Tricycle TVS King 200cc (6 Places)",
+    "desc": "Moteur 200cc robuste, 6 places assises, fret maritime et dédouanement Pointe-Noire inclus.",
+    "price": 997000,
+    "tag": "PROMO EXCLUSIVE"
+  },
+  {
+    "id": "sol-3kva",
+    "cat": "solaire",
+    "title": "Kit Solaire Résidentiel Hybride 3 kVA",
+    "desc": "4 panneaux monocristallins 550W, onduleur hybride 3kVA MPPT, 2 batteries Gel 200Ah + pose.",
+    "price": 1450000,
+    "tag": "SOLAIRE"
+  },
+  {
+    "id": "sol-10kva",
+    "cat": "solaire",
+    "title": "Centrale Solaire Entreprise 10 kVA Lithium",
+    "desc": "16 panneaux 550W, onduleur 10kVA, pack batterie Lithium LiFePO4 10kWh, coffret AC/DC complet.",
+    "price": 4650000,
+    "tag": "SOLAIRE PRO"
+  },
+  {
+    "id": "cctv-4k",
+    "cat": "securite",
+    "title": "Pack Vidéosurveillance IP 8 Caméras 4K + NVR",
+    "desc": "8 caméras IP67 vision nocturne couleur, NVR 8 canaux H.265+, disque dur 2To, accès smartphone.",
+    "price": 680000,
+    "tag": "VIDÉOSURVEILLANCE"
+  },
+  {
+    "id": "cctv-solar",
+    "cat": "securite",
+    "title": "Caméra Solaire Autonome 4G PTZ 8MP",
+    "desc": "Panneau solaire intégré, carte SIM 4G, rotation 355°, détection humaine intelligente.",
+    "price": 185000,
+    "tag": "AUTONOME 4G"
+  },
+  {
+    "id": "fence-100",
+    "cat": "securite",
+    "title": "Kit Clôture Électrique Périmétrique (100m)",
+    "desc": "Électrificateur haute tension avec alarme sirène, piquets isolateurs, fil inox et plaques danger.",
+    "price": 590000,
+    "tag": "CLÔTURE ÉLECTRIQUE"
+  },
+  {
+    "id": "access-bio",
+    "cat": "securite",
+    "title": "Terminal Contrôle d'Accès Biométrique & Badge",
+    "desc": "Reconnaissance faciale, empreinte digitale, lecteur RFID, ventouse électromagnétique 280kg.",
+    "price": 240000,
+    "tag": "CONTRÔLE D'ACCÈS"
+  },
+  {
+    "id": "gps-pro",
+    "cat": "gps",
+    "title": "Traceur GPS Véhicule & Flotte Temps Réel",
+    "desc": "Coupure moteur à distance, alerte sortie de zone, plateforme web/mobile 12 mois inclus.",
+    "price": 85000,
+    "tag": "GÉOLOCALISATION"
+  },
+  {
+    "id": "net-rack",
+    "cat": "reseau",
+    "title": "Armoire Réseau 12U + Switch PoE 24 Ports",
+    "desc": "Baie brassage murale, switch Gigabit PoE, panneau de brassage Cat6 et onduleur rack 1500VA.",
+    "price": 520000,
+    "tag": "RÉSEAUX & IT"
+  },
+  {
+    "id": "ind-pump",
+    "cat": "industrie",
+    "title": "Groupe Électropompe Industriel Haute Pression",
+    "desc": "Pompe centrifuge triphasée 15kW, armoire de commande et protection thermique, origine certifiée.",
+    "price": 1890000,
+    "tag": "INDUSTRIE"
+  },
+  {
+    "id": "gen-cummins-40kva-ats",
+    "cat": "industrie",
+    "title": "Groupe électrogène diesel 40 kVA – Cummins / Perkins avec ATS",
+    "desc": "Puissance principale annoncée : 40 kW / 40 kVA ; 50 Hz, monophasé 220 V, facteur de puissance 1,0, 1 800 tr/min. Moteur annoncé New Genuine Perkins et Cummins, contrôleur Smartgen HGM6120N, disjoncteur CHINT, version silencieuse, réservoir sur base pour 8 heures. ATS indiqué sur l’affiche. Garantie annoncée : 1 000 heures / 1 an.",
+    "price": 7455400,
+    "tag": "GROUPE ÉLECTROGÈNE",
+    "image": "assets/groupe-electrogene-cummins-40kva-ats.webp"
+  },
+  {
+    "id": "gen-cummins-40kva-leroy",
+    "cat": "industrie",
+    "title": "Groupe électrogène diesel 40 kVA – Cummins / Leroy Somer",
+    "desc": "Puissance principale annoncée : 40 kW / 40 kVA ; 50 Hz, monophasé 240 V, 1 800 tr/min. Moteur Cummins, alternateur Leroy Somer, contrôleur Smartgen HGM6120N, version silencieuse et réservoir sur base pour 8 heures. ATS non précisé sur l’affiche.",
+    "price": 7333600,
+    "tag": "GROUPE ÉLECTROGÈNE",
+    "image": "assets/groupe-electrogene-cummins-40kva-leroy-somer.webp"
+  }
+]

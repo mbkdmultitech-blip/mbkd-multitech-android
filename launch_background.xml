@@ -1,0 +1,9 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@android:color/background_dark" />
+    <item>
+        <bitmap
+            android:src="@drawable/ic_launcher"
+            android:gravity="center"
+            android:filter="true" />
+    </item>
+</layer-list>
