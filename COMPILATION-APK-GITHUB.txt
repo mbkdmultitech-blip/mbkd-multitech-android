@@ -1,0 +1,23 @@
+COMPILATION AUTOMATIQUE DE L'APK — MBKD MULTITECH
+
+Je ne peux pas compiler directement dans l'environnement actuel : Android SDK et Gradle ne sont pas installés.
+Le projet contient maintenant un workflow GitHub Actions qui compile un APK Android installable.
+
+ÉTAPES
+1. Créer un compte sur https://github.com/ si nécessaire.
+2. Créer un nouveau dépôt, par exemple : mbkd-multitech-android.
+3. Décompresser cette archive ZIP sur votre ordinateur.
+4. Importer TOUS les fichiers et dossiers du projet dans le dépôt GitHub (y compris le dossier caché .github).
+5. Dans GitHub, ouvrir l'onglet Actions.
+6. Choisir "Build MBKD MULTITECH APK", puis "Run workflow".
+7. Attendre la fin du travail (statut vert).
+8. Ouvrir le résultat de l'exécution, section Artifacts, et télécharger "MBKD-MULTITECH-APK-debug".
+9. Décompresser le fichier téléchargé : app-debug.apk est l'application à installer sur Android.
+
+IMPORTANT
+- Cet APK debug est installable pour les essais et le partage direct, mais il n'est pas une version de publication Google Play.
+- Pour une diffusion professionnelle et Google Play, créer une clé de signature privée et générer un APK/AAB release signé.
+- Ne jamais envoyer la clé privée ni ses mots de passe dans le dépôt GitHub.
+- Le logo original fourni est conservé sans retouche dans les ressources de l'application.
+- Les fonctions en ligne (sourcing, chat, administration) nécessitent le site et le backend Cloudflare opérationnels.
+- Le mode hors ligne présente les informations et le catalogue intégrés ; il ne peut pas enregistrer une demande ni envoyer un message sans Internet.
